@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html, body {
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    padding: 20px;
+    background-color: bisque;
+      
+}
+
+main {
+    background-color: lightgrey;
+    display: flex; /* Usar flexbox para alinear las secciones horizontalmente */
+}
+
+li{
+    list-style-type: none; /* Quitar los puntos de las listas */
+
+}
+
+main section{
+    margin-left: 20px;
+}
+
+main section h2 {
+    margin-left: 100px;
+     
+}
+main aside {
+    border-right: black 2px solid;
+    background-color: rgb(0, 191, 255);
+    padding: 20px;
+}
+
+article {
+    max-width: 400px; /* Se usa con flex-wrap*/
+    margin-right: 40px;
+}
+
+article img {
+    width: 220px;
+    height: 200px;
+}
+
+article p {
+    text-align: justify;
+
+}
+
+.contenedorProductos {
+    display: flex; /* Usar flexbox para organizar los artículos */
+    flex-wrap: wrap; /* Permitir que los artículos se envuelvan a la siguiente línea si es necesario */
+}
+
+footer {
+    background-color: bisque;
+    text-align: center;
+    padding: 10px;
+}
